@@ -54,6 +54,14 @@ Earned November 2026
 
 ## Cloud Engineering Portfolio
 
+### Azure Governance & Security Hardening
+
+Implemented and validated Azure governance and security controls through policy enforcement, mandatory resource tagging, compliance remediation, deletion protection, and storage account hardening. Achieved 100% compliance across both lab policies for two evaluated resources.
+
+**Technologies:** Azure Policy, Resource Locks, Azure Activity Log, Azure Storage, Microsoft Entra ID
+
+[View Project Repository](https://github.com/qasiymsg/Azure-Governance-Security-Hardening)
+
 ### Azure Infrastructure as Code with Terraform
 
 Automated Azure network infrastructure provisioning, incremental deployments, state verification, provider troubleshooting, and controlled infrastructure teardown planning.
